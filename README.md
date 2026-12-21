@@ -8,7 +8,7 @@ Validates OneRoster v1.1 and v1.2 CSV roster sets prior to SIS/Clever/ClassLink 
 npx skills add wwewtech/oneroster-csv-validator
 ```
 
-**[Live Showcase & CSV Linter](https://wwewtech.github.io/oneroster-csv-validator/)** • **[skills.sh](https://skills.sh/wwewtech/oneroster-csv-validator)** • **[SKILL.md](SKILL.md)** • **[GitHub](https://github.com/wwewtech/oneroster-csv-validator)**
+**[Live Showcase & CSV Linter](https://wwewtech.github.io/oneroster-csv-validator/)** • **[skills.sh](https://skills.sh/wwewtech/oneroster-csv-validator)** • **[SKILL.md](skills/oneroster-csv-validator/SKILL.md)** • **[GitHub](https://github.com/wwewtech/oneroster-csv-validator)**
 
 ---
 
